@@ -7,12 +7,12 @@
     "divCaptureReturn": 24.1241,
     "bestStrategy": "DC",
     "bestReturn": 24.1241,
-    "finalValue": 2512411.0,
+    "finalValue": 2512406.0,
     "dcWinRate": 0.963,
     "riskVolatility": 0.2,
     "riskLevel": "PENDING",
     "medianDividend": 0.157,
-    "forwardYield": 45.2,
+    "forwardYield": 45.8,
     "category": "top-performers"
   },
   {
@@ -23,12 +23,12 @@
     "divCaptureReturn": 18.7056,
     "bestStrategy": "DC",
     "bestReturn": 18.7056,
-    "finalValue": 1970559.0,
+    "finalValue": 1970561.0,
     "dcWinRate": 0.9590000000000001,
     "riskVolatility": 0.191,
     "riskLevel": "PENDING",
     "medianDividend": 0.075,
-    "forwardYield": 40.7,
+    "forwardYield": 41.6,
     "category": "top-performers"
   },
   {
@@ -39,12 +39,12 @@
     "divCaptureReturn": 15.0679,
     "bestStrategy": "DC",
     "bestReturn": 15.0679,
-    "finalValue": 1606786.0,
+    "finalValue": 1606793.0,
     "dcWinRate": 0.978,
     "riskVolatility": 0.266,
     "riskLevel": "PENDING",
     "medianDividend": 0.224,
-    "forwardYield": 61.6,
+    "forwardYield": 62.2,
     "category": "top-performers"
   },
   {
@@ -52,15 +52,15 @@
     "tradingDays": 94,
     "exDivDay": "Monday",
     "buyHoldReturn": 5.0962,
-    "divCaptureReturn": 11.726600000000001,
+    "divCaptureReturn": 11.726700000000001,
     "bestStrategy": "DC",
-    "bestReturn": 11.726600000000001,
-    "finalValue": 1272657.0,
+    "bestReturn": 11.726700000000001,
+    "finalValue": 1272665.0,
     "dcWinRate": 0.777,
     "riskVolatility": 0.72,
     "riskLevel": "PENDING",
     "medianDividend": 0.264,
-    "forwardYield": 57.1,
+    "forwardYield": 59.1,
     "category": "excluded"
   },
   {
@@ -76,7 +76,7 @@
     "riskVolatility": 0.5720000000000001,
     "riskLevel": "PENDING",
     "medianDividend": 0.092,
-    "forwardYield": 39.5,
+    "forwardYield": 40.0,
     "category": "excluded"
   },
   {
@@ -84,15 +84,15 @@
     "tradingDays": 118,
     "exDivDay": "Wednesday",
     "buyHoldReturn": 2.8292,
-    "divCaptureReturn": 11.396500000000001,
+    "divCaptureReturn": 11.396600000000001,
     "bestStrategy": "DC",
-    "bestReturn": 11.396500000000001,
-    "finalValue": 1239651.0,
+    "bestReturn": 11.396600000000001,
+    "finalValue": 1239657.0,
     "dcWinRate": 0.941,
     "riskVolatility": 0.28800000000000003,
     "riskLevel": "PENDING",
     "medianDividend": 0.049,
-    "forwardYield": 41.8,
+    "forwardYield": 41.4,
     "category": "top-performers"
   },
   {
@@ -103,12 +103,12 @@
     "divCaptureReturn": 11.2543,
     "bestStrategy": "DC",
     "bestReturn": 11.2543,
-    "finalValue": 1225433.0,
+    "finalValue": 1225434.0,
     "dcWinRate": 0.7340000000000001,
     "riskVolatility": 0.9109999999999999,
     "riskLevel": "PENDING",
     "medianDividend": 0.066,
-    "forwardYield": 95.5,
+    "forwardYield": 101.8,
     "category": "excluded"
   },
   {
@@ -124,7 +124,7 @@
     "riskVolatility": 0.688,
     "riskLevel": "PENDING",
     "medianDividend": 1.241,
-    "forwardYield": 174.1,
+    "forwardYield": 187.2,
     "category": "excluded"
   },
   {
@@ -135,12 +135,12 @@
     "divCaptureReturn": 9.9375,
     "bestStrategy": "DC",
     "bestReturn": 9.9375,
-    "finalValue": 1093749.0,
+    "finalValue": 1093747.0,
     "dcWinRate": 0.983,
     "riskVolatility": 0.168,
     "riskLevel": "PENDING",
     "medianDividend": 0.054,
-    "forwardYield": 93.4,
+    "forwardYield": 93.9,
     "category": "top-performers"
   },
   {
@@ -151,12 +151,12 @@
     "divCaptureReturn": 9.815199999999999,
     "bestStrategy": "DC",
     "bestReturn": 9.815199999999999,
-    "finalValue": 1081517.0,
+    "finalValue": 1081516.0,
     "dcWinRate": 0.9690000000000001,
     "riskVolatility": 0.196,
     "riskLevel": "PENDING",
     "medianDividend": 0.061,
-    "forwardYield": 73.9,
+    "forwardYield": 74.7,
     "category": "top-performers"
   },
   {
@@ -172,7 +172,7 @@
     "riskVolatility": 0.754,
     "riskLevel": "PENDING",
     "medianDividend": 0.197,
-    "forwardYield": 60.3,
+    "forwardYield": 63.7,
     "category": "excluded"
   },
   {
@@ -188,7 +188,7 @@
     "riskVolatility": 0.8759999999999999,
     "riskLevel": "PENDING",
     "medianDividend": 0.199,
-    "forwardYield": 71.6,
+    "forwardYield": 74.8,
     "category": "excluded"
   },
   {
@@ -204,7 +204,7 @@
     "riskVolatility": 0.172,
     "riskLevel": "PENDING",
     "medianDividend": 0.102,
-    "forwardYield": 94.9,
+    "forwardYield": 95.2,
     "category": "top-performers"
   },
   {
@@ -220,7 +220,7 @@
     "riskVolatility": 1.063,
     "riskLevel": "PENDING",
     "medianDividend": 0.021,
-    "forwardYield": 77.4,
+    "forwardYield": 83.0,
     "category": "excluded"
   },
   {
@@ -236,7 +236,7 @@
     "riskVolatility": 0.193,
     "riskLevel": "PENDING",
     "medianDividend": 0.046,
-    "forwardYield": 29.0,
+    "forwardYield": 29.1,
     "category": "top-performers"
   },
   {
@@ -247,28 +247,28 @@
     "divCaptureReturn": 5.9879,
     "bestStrategy": "DC",
     "bestReturn": 5.9879,
-    "finalValue": 698795.0,
+    "finalValue": 698793.0,
     "dcWinRate": 0.941,
     "riskVolatility": 0.33399999999999996,
     "riskLevel": "PENDING",
     "medianDividend": 0.061,
-    "forwardYield": 32.5,
+    "forwardYield": 32.9,
     "category": "top-performers"
   },
   {
     "ticker": "SEMY",
     "tradingDays": 57,
     "exDivDay": "Thursday",
-    "buyHoldReturn": 2.822,
+    "buyHoldReturn": 2.8223000000000003,
     "divCaptureReturn": 5.889600000000001,
     "bestStrategy": "DC",
     "bestReturn": 5.889600000000001,
-    "finalValue": 688962.0,
+    "finalValue": 688960.0,
     "dcWinRate": 0.9470000000000001,
     "riskVolatility": 0.22899999999999998,
     "riskLevel": "PENDING",
     "medianDividend": 0.117,
-    "forwardYield": 64.9,
+    "forwardYield": 65.5,
     "category": "top-performers"
   },
   {
@@ -276,15 +276,15 @@
     "tradingDays": 142,
     "exDivDay": "Wednesday",
     "buyHoldReturn": 2.635,
-    "divCaptureReturn": 5.3651,
+    "divCaptureReturn": 5.3652,
     "bestStrategy": "DC",
-    "bestReturn": 5.3651,
-    "finalValue": 636512.0,
+    "bestReturn": 5.3652,
+    "finalValue": 636519.0,
     "dcWinRate": 0.8590000000000001,
     "riskVolatility": 0.36,
     "riskLevel": "PENDING",
     "medianDividend": 0.12,
-    "forwardYield": 24.0,
+    "forwardYield": 24.3,
     "category": "top-performers"
   },
   {
@@ -300,7 +300,7 @@
     "riskVolatility": 1.317,
     "riskLevel": "PENDING",
     "medianDividend": 0.847,
-    "forwardYield": 67.8,
+    "forwardYield": 71.3,
     "category": "excluded"
   },
   {
@@ -311,12 +311,12 @@
     "divCaptureReturn": 5.2962,
     "bestStrategy": "DC",
     "bestReturn": 5.2962,
-    "finalValue": 629620.0,
+    "finalValue": 629621.0,
     "dcWinRate": 0.9059999999999999,
     "riskVolatility": 0.196,
     "riskLevel": "PENDING",
     "medianDividend": 0.045,
-    "forwardYield": 69.4,
+    "forwardYield": 69.7,
     "category": "top-performers"
   },
   {
@@ -327,12 +327,12 @@
     "divCaptureReturn": 5.2254,
     "bestStrategy": "DC",
     "bestReturn": 5.2254,
-    "finalValue": 622535.0,
+    "finalValue": 622536.0,
     "dcWinRate": 0.955,
     "riskVolatility": 0.19699999999999998,
     "riskLevel": "PENDING",
     "medianDividend": 0.14,
-    "forwardYield": 70.8,
+    "forwardYield": 71.4,
     "category": "top-performers"
   },
   {
@@ -348,7 +348,7 @@
     "riskVolatility": 0.196,
     "riskLevel": "PENDING",
     "medianDividend": 0.055,
-    "forwardYield": 65.8,
+    "forwardYield": 66.7,
     "category": "top-performers"
   },
   {
@@ -375,12 +375,12 @@
     "divCaptureReturn": 4.9169,
     "bestStrategy": "DC",
     "bestReturn": 4.9169,
-    "finalValue": 591686.0,
+    "finalValue": 591685.0,
     "dcWinRate": 0.9640000000000001,
     "riskVolatility": 0.184,
     "riskLevel": "PENDING",
     "medianDividend": 0.053,
-    "forwardYield": 70.8,
+    "forwardYield": 71.2,
     "category": "top-performers"
   },
   {
@@ -391,12 +391,12 @@
     "divCaptureReturn": 4.432799999999999,
     "bestStrategy": "DC",
     "bestReturn": 4.432799999999999,
-    "finalValue": 543277.0,
+    "finalValue": 543278.0,
     "dcWinRate": 0.852,
     "riskVolatility": 0.743,
     "riskLevel": "PENDING",
     "medianDividend": 0.425,
-    "forwardYield": 97.4,
+    "forwardYield": 94.2,
     "category": "excluded"
   },
   {
@@ -412,23 +412,23 @@
     "riskVolatility": 0.7,
     "riskLevel": "PENDING",
     "medianDividend": 0.128,
-    "forwardYield": 57.6,
+    "forwardYield": 60.2,
     "category": "excluded"
   },
   {
     "ticker": "QBY",
     "tradingDays": 55,
     "exDivDay": "Thursday",
-    "buyHoldReturn": 0.8755,
+    "buyHoldReturn": 0.8756999999999999,
     "divCaptureReturn": 4.1975999999999996,
     "bestStrategy": "DC",
     "bestReturn": 4.1975999999999996,
-    "finalValue": 519763.0,
+    "finalValue": 519764.0,
     "dcWinRate": 1.0,
     "riskVolatility": 0.17600000000000002,
     "riskLevel": "PENDING",
     "medianDividend": 0.058,
-    "forwardYield": 77.0,
+    "forwardYield": 77.6,
     "category": "top-performers"
   },
   {
@@ -439,12 +439,12 @@
     "divCaptureReturn": 3.7758999999999996,
     "bestStrategy": "DC",
     "bestReturn": 3.7758999999999996,
-    "finalValue": 477586.0,
+    "finalValue": 477585.0,
     "dcWinRate": 0.852,
     "riskVolatility": 0.619,
     "riskLevel": "PENDING",
     "medianDividend": 0.228,
-    "forwardYield": 73.0,
+    "forwardYield": 74.6,
     "category": "excluded"
   },
   {
@@ -460,7 +460,7 @@
     "riskVolatility": 0.738,
     "riskLevel": "PENDING",
     "medianDividend": 0.079,
-    "forwardYield": 82.6,
+    "forwardYield": 85.2,
     "category": "excluded"
   },
   {
@@ -476,7 +476,7 @@
     "riskVolatility": 0.534,
     "riskLevel": "PENDING",
     "medianDividend": 0.127,
-    "forwardYield": 61.4,
+    "forwardYield": 62.6,
     "category": "excluded"
   },
   {
@@ -492,7 +492,7 @@
     "riskVolatility": 0.38299999999999995,
     "riskLevel": "PENDING",
     "medianDividend": 0.049,
-    "forwardYield": 41.2,
+    "forwardYield": 41.4,
     "category": "top-performers"
   },
   {
@@ -508,7 +508,7 @@
     "riskVolatility": 0.545,
     "riskLevel": "PENDING",
     "medianDividend": 0.079,
-    "forwardYield": 72.5,
+    "forwardYield": 73.8,
     "category": "excluded"
   },
   {
@@ -519,12 +519,12 @@
     "divCaptureReturn": 3.2802,
     "bestStrategy": "DC",
     "bestReturn": 3.2802,
-    "finalValue": 428016.0,
+    "finalValue": 428018.0,
     "dcWinRate": 0.8859999999999999,
     "riskVolatility": 0.7509999999999999,
     "riskLevel": "PENDING",
     "medianDividend": 0.376,
-    "forwardYield": 40.1,
+    "forwardYield": 40.5,
     "category": "excluded"
   },
   {
@@ -535,12 +535,12 @@
     "divCaptureReturn": 3.2317,
     "bestStrategy": "DC",
     "bestReturn": 3.2317,
-    "finalValue": 423169.0,
+    "finalValue": 423170.0,
     "dcWinRate": 0.878,
     "riskVolatility": 0.522,
     "riskLevel": "PENDING",
     "medianDividend": 0.229,
-    "forwardYield": 34.6,
+    "forwardYield": 34.9,
     "category": "excluded"
   },
   {
@@ -556,7 +556,7 @@
     "riskVolatility": 0.659,
     "riskLevel": "PENDING",
     "medianDividend": 0.387,
-    "forwardYield": 106.5,
+    "forwardYield": 103.1,
     "category": "excluded"
   },
   {
@@ -572,7 +572,7 @@
     "riskVolatility": 1.6380000000000001,
     "riskLevel": "PENDING",
     "medianDividend": 0.03,
-    "forwardYield": 73.1,
+    "forwardYield": 79.2,
     "category": "excluded"
   },
   {
@@ -588,7 +588,7 @@
     "riskVolatility": 0.992,
     "riskLevel": "PENDING",
     "medianDividend": 0.025,
-    "forwardYield": 85.0,
+    "forwardYield": 86.5,
     "category": "excluded"
   },
   {
@@ -599,12 +599,12 @@
     "divCaptureReturn": 2.9776,
     "bestStrategy": "DC",
     "bestReturn": 2.9776,
-    "finalValue": 397755.0,
+    "finalValue": 397756.0,
     "dcWinRate": 0.866,
     "riskVolatility": 0.23,
     "riskLevel": "PENDING",
     "medianDividend": 0.09,
-    "forwardYield": 31.0,
+    "forwardYield": 31.1,
     "category": "top-performers"
   },
   {
@@ -620,7 +620,7 @@
     "riskVolatility": 0.637,
     "riskLevel": "PENDING",
     "medianDividend": 0.1,
-    "forwardYield": 74.8,
+    "forwardYield": 77.4,
     "category": "excluded"
   },
   {
@@ -636,7 +636,7 @@
     "riskVolatility": 1.036,
     "riskLevel": "PENDING",
     "medianDividend": 0.405,
-    "forwardYield": 60.2,
+    "forwardYield": 60.7,
     "category": "excluded"
   },
   {
@@ -647,12 +647,12 @@
     "divCaptureReturn": 2.682,
     "bestStrategy": "DC",
     "bestReturn": 2.682,
-    "finalValue": 368205.0,
+    "finalValue": 368203.0,
     "dcWinRate": 0.754,
     "riskVolatility": 0.8420000000000001,
     "riskLevel": "PENDING",
     "medianDividend": 0.107,
-    "forwardYield": 56.8,
+    "forwardYield": 58.6,
     "category": "excluded"
   },
   {
@@ -660,10 +660,10 @@
     "tradingDays": 65,
     "exDivDay": "Thursday",
     "buyHoldReturn": 1.1007,
-    "divCaptureReturn": 2.5858999999999996,
+    "divCaptureReturn": 2.5860000000000003,
     "bestStrategy": "DC",
-    "bestReturn": 2.5858999999999996,
-    "finalValue": 358594.0,
+    "bestReturn": 2.5860000000000003,
+    "finalValue": 358595.0,
     "dcWinRate": 0.9079999999999999,
     "riskVolatility": 0.174,
     "riskLevel": "PENDING",
@@ -684,7 +684,7 @@
     "riskVolatility": 0.18899999999999997,
     "riskLevel": "PENDING",
     "medianDividend": 0.113,
-    "forwardYield": 59.7,
+    "forwardYield": 60.0,
     "category": "top-performers"
   },
   {
@@ -695,12 +695,12 @@
     "divCaptureReturn": 2.5027,
     "bestStrategy": "DC",
     "bestReturn": 2.5027,
-    "finalValue": 350268.0,
+    "finalValue": 350267.0,
     "dcWinRate": 0.843,
     "riskVolatility": 0.364,
     "riskLevel": "PENDING",
     "medianDividend": 0.11,
-    "forwardYield": 29.8,
+    "forwardYield": 30.1,
     "category": "top-performers"
   },
   {
@@ -708,15 +708,15 @@
     "tradingDays": 94,
     "exDivDay": "Monday",
     "buyHoldReturn": 1.9882,
-    "divCaptureReturn": 2.3803,
+    "divCaptureReturn": 2.3802000000000003,
     "bestStrategy": "DC",
-    "bestReturn": 2.3803,
+    "bestReturn": 2.3802000000000003,
     "finalValue": 338025.0,
     "dcWinRate": 0.745,
     "riskVolatility": 1.24,
     "riskLevel": "PENDING",
     "medianDividend": 0.133,
-    "forwardYield": 36.7,
+    "forwardYield": 38.1,
     "category": "excluded"
   },
   {
@@ -732,7 +732,7 @@
     "riskVolatility": 0.813,
     "riskLevel": "PENDING",
     "medianDividend": 0.086,
-    "forwardYield": 72.2,
+    "forwardYield": 75.2,
     "category": "excluded"
   },
   {
@@ -764,7 +764,7 @@
     "riskVolatility": 0.682,
     "riskLevel": "PENDING",
     "medianDividend": 0.119,
-    "forwardYield": 61.5,
+    "forwardYield": 63.5,
     "category": "excluded"
   },
   {
@@ -775,12 +775,12 @@
     "divCaptureReturn": 2.2107,
     "bestStrategy": "DC",
     "bestReturn": 2.2107,
-    "finalValue": 321070.0,
+    "finalValue": 321069.0,
     "dcWinRate": 0.853,
     "riskVolatility": 0.223,
     "riskLevel": "PENDING",
     "medianDividend": 0.113,
-    "forwardYield": 24.3,
+    "forwardYield": 24.4,
     "category": "top-performers"
   },
   {
@@ -796,7 +796,7 @@
     "riskVolatility": 0.245,
     "riskLevel": "PENDING",
     "medianDividend": 0.135,
-    "forwardYield": 19.5,
+    "forwardYield": 19.6,
     "category": "top-performers"
   },
   {
@@ -807,12 +807,12 @@
     "divCaptureReturn": 2.0959,
     "bestStrategy": "DC",
     "bestReturn": 2.0959,
-    "finalValue": 309595.0,
+    "finalValue": 309594.0,
     "dcWinRate": 0.838,
     "riskVolatility": 1.2890000000000001,
     "riskLevel": "PENDING",
     "medianDividend": 0.115,
-    "forwardYield": 47.2,
+    "forwardYield": 47.8,
     "category": "excluded"
   },
   {
@@ -820,10 +820,10 @@
     "tradingDays": 69,
     "exDivDay": "Wednesday",
     "buyHoldReturn": 1.0222,
-    "divCaptureReturn": 2.0731,
+    "divCaptureReturn": 2.0732,
     "bestStrategy": "DC",
-    "bestReturn": 2.0731,
-    "finalValue": 307315.0,
+    "bestReturn": 2.0732,
+    "finalValue": 307316.0,
     "dcWinRate": 0.9420000000000001,
     "riskVolatility": 0.14800000000000002,
     "riskLevel": "PENDING",
@@ -844,7 +844,7 @@
     "riskVolatility": 0.5539999999999999,
     "riskLevel": "PENDING",
     "medianDividend": 0.353,
-    "forwardYield": 54.2,
+    "forwardYield": 54.8,
     "category": "excluded"
   },
   {
@@ -860,7 +860,7 @@
     "riskVolatility": 0.293,
     "riskLevel": "PENDING",
     "medianDividend": 0.174,
-    "forwardYield": 22.8,
+    "forwardYield": 23.1,
     "category": "top-performers"
   },
   {
@@ -871,7 +871,7 @@
     "divCaptureReturn": 1.8143,
     "bestStrategy": "DC",
     "bestReturn": 1.8143,
-    "finalValue": 281430.0,
+    "finalValue": 281431.0,
     "dcWinRate": 0.87,
     "riskVolatility": 0.226,
     "riskLevel": "PENDING",
@@ -892,7 +892,7 @@
     "riskVolatility": 0.5820000000000001,
     "riskLevel": "PENDING",
     "medianDividend": 0.423,
-    "forwardYield": 49.4,
+    "forwardYield": 50.7,
     "category": "excluded"
   },
   {
@@ -908,7 +908,7 @@
     "riskVolatility": 0.45799999999999996,
     "riskLevel": "PENDING",
     "medianDividend": 0.248,
-    "forwardYield": 37.0,
+    "forwardYield": 37.6,
     "category": "excluded"
   },
   {
@@ -916,15 +916,15 @@
     "tradingDays": 61,
     "exDivDay": "Thursday",
     "buyHoldReturn": 1.075,
-    "divCaptureReturn": 1.7956999999999999,
+    "divCaptureReturn": 1.7958,
     "bestStrategy": "DC",
-    "bestReturn": 1.7956999999999999,
-    "finalValue": 279574.0,
+    "bestReturn": 1.7958,
+    "finalValue": 279575.0,
     "dcWinRate": 0.82,
     "riskVolatility": 0.547,
     "riskLevel": "PENDING",
     "medianDividend": 0.144,
-    "forwardYield": 48.8,
+    "forwardYield": 48.3,
     "category": "excluded"
   },
   {
@@ -935,12 +935,12 @@
     "divCaptureReturn": 1.7889,
     "bestStrategy": "DC",
     "bestReturn": 1.7889,
-    "finalValue": 278893.0,
+    "finalValue": 278892.0,
     "dcWinRate": 0.77,
     "riskVolatility": 0.502,
     "riskLevel": "PENDING",
     "medianDividend": 0.18,
-    "forwardYield": 45.8,
+    "forwardYield": 46.4,
     "category": "excluded"
   },
   {
@@ -956,7 +956,7 @@
     "riskVolatility": 0.37,
     "riskLevel": "PENDING",
     "medianDividend": 0.227,
-    "forwardYield": 35.7,
+    "forwardYield": 35.9,
     "category": "top-performers"
   },
   {
@@ -967,12 +967,12 @@
     "divCaptureReturn": 1.7346000000000001,
     "bestStrategy": "DC",
     "bestReturn": 1.7346000000000001,
-    "finalValue": 273458.0,
+    "finalValue": 273457.0,
     "dcWinRate": 0.738,
     "riskVolatility": 0.765,
     "riskLevel": "PENDING",
     "medianDividend": 0.036,
-    "forwardYield": 61.8,
+    "forwardYield": 63.2,
     "category": "excluded"
   },
   {
@@ -988,7 +988,7 @@
     "riskVolatility": 0.24600000000000002,
     "riskLevel": "PENDING",
     "medianDividend": 0.148,
-    "forwardYield": 29.9,
+    "forwardYield": 30.1,
     "category": "top-performers"
   },
   {
@@ -1004,7 +1004,7 @@
     "riskVolatility": 0.547,
     "riskLevel": "PENDING",
     "medianDividend": 0.239,
-    "forwardYield": 65.7,
+    "forwardYield": 67.2,
     "category": "excluded"
   },
   {
@@ -1015,12 +1015,12 @@
     "divCaptureReturn": 1.6978,
     "bestStrategy": "DC",
     "bestReturn": 1.6978,
-    "finalValue": 269783.0,
+    "finalValue": 269784.0,
     "dcWinRate": 0.77,
     "riskVolatility": 0.6659999999999999,
     "riskLevel": "PENDING",
     "medianDividend": 0.195,
-    "forwardYield": 86.3,
+    "forwardYield": 86.4,
     "category": "excluded"
   },
   {
@@ -1036,7 +1036,7 @@
     "riskVolatility": 0.841,
     "riskLevel": "PENDING",
     "medianDividend": 0.306,
-    "forwardYield": 48.3,
+    "forwardYield": 49.1,
     "category": "excluded"
   },
   {
@@ -1047,7 +1047,7 @@
     "divCaptureReturn": 1.5937999999999999,
     "bestStrategy": "DC",
     "bestReturn": 1.5937999999999999,
-    "finalValue": 259377.0,
+    "finalValue": 259376.0,
     "dcWinRate": 0.77,
     "riskVolatility": 0.647,
     "riskLevel": "PENDING",
@@ -1068,7 +1068,7 @@
     "riskVolatility": 1.244,
     "riskLevel": "PENDING",
     "medianDividend": 0.263,
-    "forwardYield": 63.0,
+    "forwardYield": 64.2,
     "category": "excluded"
   },
   {
@@ -1084,7 +1084,7 @@
     "riskVolatility": 0.66,
     "riskLevel": "PENDING",
     "medianDividend": 0.371,
-    "forwardYield": 66.0,
+    "forwardYield": 68.2,
     "category": "excluded"
   },
   {
@@ -1116,7 +1116,7 @@
     "riskVolatility": 0.526,
     "riskLevel": "PENDING",
     "medianDividend": 0.099,
-    "forwardYield": 43.4,
+    "forwardYield": 44.4,
     "category": "excluded"
   },
   {
@@ -1127,12 +1127,12 @@
     "divCaptureReturn": 1.3305,
     "bestStrategy": "DC",
     "bestReturn": 1.3305,
-    "finalValue": 233053.0,
+    "finalValue": 233054.0,
     "dcWinRate": 0.778,
     "riskVolatility": 0.447,
     "riskLevel": "PENDING",
     "medianDividend": 0.162,
-    "forwardYield": 31.2,
+    "forwardYield": 31.5,
     "category": "excluded"
   },
   {
@@ -1148,7 +1148,7 @@
     "riskVolatility": 0.5760000000000001,
     "riskLevel": "PENDING",
     "medianDividend": 0.216,
-    "forwardYield": 57.5,
+    "forwardYield": 59.1,
     "category": "excluded"
   },
   {
@@ -1164,7 +1164,7 @@
     "riskVolatility": 0.556,
     "riskLevel": "PENDING",
     "medianDividend": 0.272,
-    "forwardYield": 53.0,
+    "forwardYield": 53.6,
     "category": "excluded"
   },
   {
@@ -1180,7 +1180,7 @@
     "riskVolatility": 0.769,
     "riskLevel": "PENDING",
     "medianDividend": 0.591,
-    "forwardYield": 87.3,
+    "forwardYield": 86.1,
     "category": "excluded"
   },
   {
@@ -1191,12 +1191,12 @@
     "divCaptureReturn": 1.2381,
     "bestStrategy": "DC",
     "bestReturn": 1.2381,
-    "finalValue": 223807.0,
+    "finalValue": 223808.0,
     "dcWinRate": 0.738,
     "riskVolatility": 0.9840000000000001,
     "riskLevel": "PENDING",
     "medianDividend": 0.033,
-    "forwardYield": 63.6,
+    "forwardYield": 65.4,
     "category": "excluded"
   },
   {
@@ -1212,7 +1212,7 @@
     "riskVolatility": 0.46399999999999997,
     "riskLevel": "PENDING",
     "medianDividend": 0.074,
-    "forwardYield": 47.3,
+    "forwardYield": 48.5,
     "category": "excluded"
   },
   {
@@ -1228,7 +1228,7 @@
     "riskVolatility": 0.184,
     "riskLevel": "PENDING",
     "medianDividend": 0.05,
-    "forwardYield": 25.0,
+    "forwardYield": 25.1,
     "category": "top-performers"
   },
   {
@@ -1244,7 +1244,7 @@
     "riskVolatility": 0.247,
     "riskLevel": "PENDING",
     "medianDividend": 0.205,
-    "forwardYield": 28.5,
+    "forwardYield": 28.8,
     "category": "top-performers"
   },
   {
@@ -1260,7 +1260,7 @@
     "riskVolatility": 0.272,
     "riskLevel": "PENDING",
     "medianDividend": 0.033,
-    "forwardYield": 29.5,
+    "forwardYield": 29.9,
     "category": "top-performers"
   },
   {
@@ -1268,7 +1268,7 @@
     "tradingDays": 81,
     "exDivDay": "Thursday",
     "buyHoldReturn": 1.0689,
-    "divCaptureReturn": 0.7911,
+    "divCaptureReturn": 0.7912,
     "bestStrategy": "B&H",
     "bestReturn": 1.0689,
     "finalValue": 206892.0,
@@ -1276,7 +1276,7 @@
     "riskVolatility": 0.155,
     "riskLevel": "PENDING",
     "medianDividend": 0.027,
-    "forwardYield": 10.1,
+    "forwardYield": 10.2,
     "category": "top-performers"
   },
   {
@@ -1287,7 +1287,7 @@
     "divCaptureReturn": 1.028,
     "bestStrategy": "DC",
     "bestReturn": 1.028,
-    "finalValue": 202801.0,
+    "finalValue": 202802.0,
     "dcWinRate": 0.8029999999999999,
     "riskVolatility": 0.29,
     "riskLevel": "PENDING",
@@ -1308,7 +1308,7 @@
     "riskVolatility": 0.314,
     "riskLevel": "PENDING",
     "medianDividend": 0.08,
-    "forwardYield": 25.0,
+    "forwardYield": 25.3,
     "category": "top-performers"
   },
   {
@@ -1324,7 +1324,7 @@
     "riskVolatility": 0.27699999999999997,
     "riskLevel": "PENDING",
     "medianDividend": 0.049,
-    "forwardYield": 26.0,
+    "forwardYield": 25.9,
     "category": "top-performers"
   },
   {
@@ -1340,7 +1340,7 @@
     "riskVolatility": 0.22399999999999998,
     "riskLevel": "PENDING",
     "medianDividend": 0.052,
-    "forwardYield": 23.5,
+    "forwardYield": 23.6,
     "category": "top-performers"
   },
   {
@@ -1356,7 +1356,7 @@
     "riskVolatility": 0.632,
     "riskLevel": "PENDING",
     "medianDividend": 0.083,
-    "forwardYield": 39.0,
+    "forwardYield": 39.4,
     "category": "excluded"
   },
   {
@@ -1372,7 +1372,7 @@
     "riskVolatility": 0.441,
     "riskLevel": "PENDING",
     "medianDividend": 0.058,
-    "forwardYield": 32.2,
+    "forwardYield": 32.5,
     "category": "excluded"
   },
   {
@@ -1404,7 +1404,7 @@
     "riskVolatility": 0.275,
     "riskLevel": "PENDING",
     "medianDividend": 0.254,
-    "forwardYield": 35.2,
+    "forwardYield": 35.7,
     "category": "top-performers"
   },
   {
@@ -1420,7 +1420,7 @@
     "riskVolatility": 0.435,
     "riskLevel": "PENDING",
     "medianDividend": 0.054,
-    "forwardYield": 33.5,
+    "forwardYield": 34.3,
     "category": "excluded"
   },
   {
@@ -1436,7 +1436,7 @@
     "riskVolatility": 0.9209999999999999,
     "riskLevel": "PENDING",
     "medianDividend": 0.081,
-    "forwardYield": 57.7,
+    "forwardYield": 58.4,
     "category": "excluded"
   },
   {
@@ -1452,7 +1452,7 @@
     "riskVolatility": 0.33799999999999997,
     "riskLevel": "PENDING",
     "medianDividend": 0.055,
-    "forwardYield": 27.3,
+    "forwardYield": 27.4,
     "category": "top-performers"
   },
   {
@@ -1468,7 +1468,7 @@
     "riskVolatility": 0.39799999999999996,
     "riskLevel": "PENDING",
     "medianDividend": 0.128,
-    "forwardYield": 19.5,
+    "forwardYield": 19.8,
     "category": "top-performers"
   },
   {
@@ -1484,7 +1484,7 @@
     "riskVolatility": 0.146,
     "riskLevel": "PENDING",
     "medianDividend": 0.093,
-    "forwardYield": 35.1,
+    "forwardYield": 34.9,
     "category": "top-performers"
   },
   {
@@ -1495,12 +1495,12 @@
     "divCaptureReturn": 0.6922,
     "bestStrategy": "DC",
     "bestReturn": 0.6922,
-    "finalValue": 169218.0,
+    "finalValue": 169219.0,
     "dcWinRate": 0.6890000000000001,
     "riskVolatility": 0.469,
     "riskLevel": "PENDING",
     "medianDividend": 0.186,
-    "forwardYield": 40.8,
+    "forwardYield": 41.1,
     "category": "excluded"
   },
   {
@@ -1516,7 +1516,7 @@
     "riskVolatility": 0.368,
     "riskLevel": "PENDING",
     "medianDividend": 0.043,
-    "forwardYield": 43.7,
+    "forwardYield": 44.6,
     "category": "top-performers"
   },
   {
@@ -1564,7 +1564,7 @@
     "riskVolatility": 0.408,
     "riskLevel": "PENDING",
     "medianDividend": 0.058,
-    "forwardYield": 34.7,
+    "forwardYield": 35.0,
     "category": "excluded"
   },
   {
@@ -1572,15 +1572,15 @@
     "tradingDays": 61,
     "exDivDay": "Thursday",
     "buyHoldReturn": 0.34369999999999995,
-    "divCaptureReturn": 0.4886,
+    "divCaptureReturn": 0.48869999999999997,
     "bestStrategy": "DC",
-    "bestReturn": 0.4886,
+    "bestReturn": 0.48869999999999997,
     "finalValue": 148865.0,
     "dcWinRate": 0.77,
     "riskVolatility": 0.33,
     "riskLevel": "PENDING",
     "medianDividend": 0.056,
-    "forwardYield": 31.9,
+    "forwardYield": 31.6,
     "category": "top-performers"
   },
   {
@@ -1612,7 +1612,7 @@
     "riskVolatility": 0.608,
     "riskLevel": "PENDING",
     "medianDividend": 0.047,
-    "forwardYield": 34.9,
+    "forwardYield": 35.8,
     "category": "excluded"
   },
   {
@@ -1628,7 +1628,7 @@
     "riskVolatility": 0.461,
     "riskLevel": "PENDING",
     "medianDividend": 0.091,
-    "forwardYield": 23.1,
+    "forwardYield": 23.4,
     "category": "excluded"
   },
   {
@@ -1644,7 +1644,7 @@
     "riskVolatility": 0.46,
     "riskLevel": "PENDING",
     "medianDividend": 0.058,
-    "forwardYield": 23.3,
+    "forwardYield": 23.6,
     "category": "excluded"
   },
   {
@@ -1655,12 +1655,12 @@
     "divCaptureReturn": 0.2666,
     "bestStrategy": "DC",
     "bestReturn": 0.2666,
-    "finalValue": 126663.0,
+    "finalValue": 126662.0,
     "dcWinRate": 0.691,
     "riskVolatility": 0.912,
     "riskLevel": "PENDING",
     "medianDividend": 0.151,
-    "forwardYield": 25.2,
+    "forwardYield": 25.7,
     "category": "excluded"
   },
   {
@@ -1684,7 +1684,7 @@
     "tradingDays": 95,
     "exDivDay": "Thursday",
     "buyHoldReturn": 0.1479,
-    "divCaptureReturn": 0.09519999999999999,
+    "divCaptureReturn": 0.0953,
     "bestStrategy": "B&H",
     "bestReturn": 0.1479,
     "finalValue": 114788.0,
@@ -1712,22 +1712,6 @@
     "category": "excluded"
   },
   {
-    "ticker": "MEMY",
-    "tradingDays": 0,
-    "exDivDay": "Friday",
-    "buyHoldReturn": 0.0756,
-    "divCaptureReturn": 0.0,
-    "bestStrategy": "B&H",
-    "bestReturn": 0.0756,
-    "finalValue": 107557.0,
-    "dcWinRate": 0.0,
-    "riskVolatility": NaN,
-    "riskLevel": "PENDING",
-    "medianDividend": 0.08,
-    "forwardYield": 30.6,
-    "category": "excluded"
-  },
-  {
     "ticker": "JMMF",
     "tradingDays": 53,
     "exDivDay": "Thursday",
@@ -1741,118 +1725,6 @@
     "riskLevel": "PENDING",
     "medianDividend": 0.077,
     "forwardYield": 4.0,
-    "category": "excluded"
-  },
-  {
-    "ticker": "YBMN",
-    "tradingDays": 0,
-    "exDivDay": "Thursday",
-    "buyHoldReturn": 0.0426,
-    "divCaptureReturn": 0.0,
-    "bestStrategy": "B&H",
-    "bestReturn": 0.0426,
-    "finalValue": 104259.0,
-    "dcWinRate": 0.0,
-    "riskVolatility": NaN,
-    "riskLevel": "PENDING",
-    "medianDividend": 0.0,
-    "forwardYield": null,
-    "category": "excluded"
-  },
-  {
-    "ticker": "HMYY",
-    "tradingDays": 0,
-    "exDivDay": "Thursday",
-    "buyHoldReturn": 0.0058,
-    "divCaptureReturn": 0.0,
-    "bestStrategy": "B&H",
-    "bestReturn": 0.0058,
-    "finalValue": 100578.0,
-    "dcWinRate": 0.0,
-    "riskVolatility": NaN,
-    "riskLevel": "PENDING",
-    "medianDividend": 0.0,
-    "forwardYield": null,
-    "category": "excluded"
-  },
-  {
-    "ticker": "GLDW",
-    "tradingDays": 0,
-    "exDivDay": "Thursday",
-    "buyHoldReturn": 0.0053,
-    "divCaptureReturn": 0.0,
-    "bestStrategy": "B&H",
-    "bestReturn": 0.0053,
-    "finalValue": 100525.0,
-    "dcWinRate": 0.0,
-    "riskVolatility": NaN,
-    "riskLevel": "PENDING",
-    "medianDividend": 0.0,
-    "forwardYield": null,
-    "category": "excluded"
-  },
-  {
-    "ticker": "ULTI",
-    "tradingDays": 0,
-    "exDivDay": "Thursday",
-    "buyHoldReturn": 0.0029,
-    "divCaptureReturn": 0.0,
-    "bestStrategy": "B&H",
-    "bestReturn": 0.0029,
-    "finalValue": 100287.0,
-    "dcWinRate": 0.0,
-    "riskVolatility": NaN,
-    "riskLevel": "PENDING",
-    "medianDividend": 0.0,
-    "forwardYield": null,
-    "category": "excluded"
-  },
-  {
-    "ticker": "COSW",
-    "tradingDays": 0,
-    "exDivDay": "Thursday",
-    "buyHoldReturn": 0.0028000000000000004,
-    "divCaptureReturn": 0.0,
-    "bestStrategy": "B&H",
-    "bestReturn": 0.0028000000000000004,
-    "finalValue": 100275.0,
-    "dcWinRate": 0.0,
-    "riskVolatility": NaN,
-    "riskLevel": "PENDING",
-    "medianDividend": 0.0,
-    "forwardYield": null,
-    "category": "excluded"
-  },
-  {
-    "ticker": "NFLW",
-    "tradingDays": 0,
-    "exDivDay": "Thursday",
-    "buyHoldReturn": 0.0022,
-    "divCaptureReturn": 0.0,
-    "bestStrategy": "B&H",
-    "bestReturn": 0.0022,
-    "finalValue": 100216.0,
-    "dcWinRate": 0.0,
-    "riskVolatility": NaN,
-    "riskLevel": "PENDING",
-    "medianDividend": 0.0,
-    "forwardYield": null,
-    "category": "excluded"
-  },
-  {
-    "ticker": "TSYW",
-    "tradingDays": 0,
-    "exDivDay": "Thursday",
-    "buyHoldReturn": 0.002,
-    "divCaptureReturn": 0.0,
-    "bestStrategy": "B&H",
-    "bestReturn": 0.002,
-    "finalValue": 100198.0,
-    "dcWinRate": 0.0,
-    "riskVolatility": NaN,
-    "riskLevel": "PENDING",
-    "medianDividend": 0.0,
-    "forwardYield": null,
     "category": "excluded"
   },
   {
@@ -1872,38 +1744,6 @@
     "category": "excluded"
   },
   {
-    "ticker": "YBST",
-    "tradingDays": 0,
-    "exDivDay": "Thursday",
-    "buyHoldReturn": 0.001,
-    "divCaptureReturn": 0.0,
-    "bestStrategy": "B&H",
-    "bestReturn": 0.001,
-    "finalValue": 100099.0,
-    "dcWinRate": 0.0,
-    "riskVolatility": NaN,
-    "riskLevel": "PENDING",
-    "medianDividend": 0.0,
-    "forwardYield": null,
-    "category": "excluded"
-  },
-  {
-    "ticker": "FBYY",
-    "tradingDays": 0,
-    "exDivDay": "Thursday",
-    "buyHoldReturn": 0.001,
-    "divCaptureReturn": 0.0,
-    "bestStrategy": "B&H",
-    "bestReturn": 0.001,
-    "finalValue": 100095.0,
-    "dcWinRate": 0.0,
-    "riskVolatility": NaN,
-    "riskLevel": "PENDING",
-    "medianDividend": 0.0,
-    "forwardYield": null,
-    "category": "excluded"
-  },
-  {
     "ticker": "YBTY",
     "tradingDays": 0,
     "exDivDay": "Thursday",
@@ -1912,86 +1752,6 @@
     "bestStrategy": "B&H",
     "bestReturn": 0.0006,
     "finalValue": 100057.0,
-    "dcWinRate": 0.0,
-    "riskVolatility": NaN,
-    "riskLevel": "PENDING",
-    "medianDividend": 0.0,
-    "forwardYield": null,
-    "category": "excluded"
-  },
-  {
-    "ticker": "UNHW",
-    "tradingDays": 0,
-    "exDivDay": "Thursday",
-    "buyHoldReturn": 0.0003,
-    "divCaptureReturn": 0.0,
-    "bestStrategy": "B&H",
-    "bestReturn": 0.0003,
-    "finalValue": 100026.0,
-    "dcWinRate": 0.0,
-    "riskVolatility": NaN,
-    "riskLevel": "PENDING",
-    "medianDividend": 0.0,
-    "forwardYield": null,
-    "category": "excluded"
-  },
-  {
-    "ticker": "BRKW",
-    "tradingDays": 0,
-    "exDivDay": "Thursday",
-    "buyHoldReturn": -0.0001,
-    "divCaptureReturn": 0.0,
-    "bestStrategy": "DC",
-    "bestReturn": 0.0,
-    "finalValue": 100000.0,
-    "dcWinRate": 0.0,
-    "riskVolatility": NaN,
-    "riskLevel": "PENDING",
-    "medianDividend": 0.0,
-    "forwardYield": null,
-    "category": "excluded"
-  },
-  {
-    "ticker": "BABW",
-    "tradingDays": 0,
-    "exDivDay": "Thursday",
-    "buyHoldReturn": -0.002,
-    "divCaptureReturn": 0.0,
-    "bestStrategy": "DC",
-    "bestReturn": 0.0,
-    "finalValue": 100000.0,
-    "dcWinRate": 0.0,
-    "riskVolatility": NaN,
-    "riskLevel": "PENDING",
-    "medianDividend": 0.0,
-    "forwardYield": null,
-    "category": "excluded"
-  },
-  {
-    "ticker": "MTYY",
-    "tradingDays": 0,
-    "exDivDay": "Thursday",
-    "buyHoldReturn": -0.0001,
-    "divCaptureReturn": 0.0,
-    "bestStrategy": "DC",
-    "bestReturn": 0.0,
-    "finalValue": 100000.0,
-    "dcWinRate": 0.0,
-    "riskVolatility": NaN,
-    "riskLevel": "PENDING",
-    "medianDividend": 0.0,
-    "forwardYield": null,
-    "category": "excluded"
-  },
-  {
-    "ticker": "UBEW",
-    "tradingDays": 0,
-    "exDivDay": "Thursday",
-    "buyHoldReturn": -0.0013,
-    "divCaptureReturn": 0.0,
-    "bestStrategy": "DC",
-    "bestReturn": 0.0,
-    "finalValue": 100000.0,
     "dcWinRate": 0.0,
     "riskVolatility": NaN,
     "riskLevel": "PENDING",
