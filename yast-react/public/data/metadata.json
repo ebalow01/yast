@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-28T14:58:29.837835",
-  "build_id": "def8449a",
+  "generated_at": "2026-12-29T14:06:44.083330",
+  "build_id": "a6e043f5",
   "version": "1.0.0",
   "status": "live",
-  "analysisDate": "December 28, 2026",
+  "analysisDate": "December 29, 2026",
   "startingCapital": 100000,
-  "totalTickers": 110,
+  "totalTickers": 125,
   "data_files": [
     "ticker_configs.json",
     "performance_data.json"
   ],
   "analysis_info": {
-    "total_tickers": 110,
+    "total_tickers": 125,
     "strategies_analyzed": [
       "Buy & Hold",
       "Dividend Capture",
